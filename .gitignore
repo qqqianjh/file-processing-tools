@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+.build_venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.exe
+
+# Local agent / editor directories
+.agents/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
